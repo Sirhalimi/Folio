@@ -14,6 +14,22 @@ Folio is a Persian, right-to-left web app for tracking spending, investments and
 
 **Try a question Folio can answer.** If you borrowed 50 million tomans and invested half in US dollars and half in gold, did you come out ahead after interest and inflation? Open **محاسبه تورم** and select **نمونهٔ ۵۰ میلیون · دلار و طلا**. Change the loan terms or payment dates to explore the result without changing your accounts.
 
+### Screenshots
+
+Sample data · Select a screenshot to view it at full size.
+
+**Desktop**
+
+<a href="docs/screenshots/desktop-dashboard.png"><img src="docs/screenshots/desktop-dashboard.png" width="100%" alt="Desktop dashboard with account balances, spending categories and a purchasing power chart"></a>
+
+**Mobile**
+
+<p align="center">
+  <a href="docs/screenshots/mobile-dashboard.png"><img src="docs/screenshots/mobile-dashboard.png" width="32%" alt="Mobile dashboard"></a>
+  <a href="docs/screenshots/mobile-expense.png"><img src="docs/screenshots/mobile-expense.png" width="32%" alt="Recording a restaurant expense"></a>
+  <a href="docs/screenshots/mobile-assets.png"><img src="docs/screenshots/mobile-assets.png" width="32%" alt="Tracking gold, dollars and Bitcoin"></a>
+</p>
+
 ### What you can track
 
 | Area | What Folio does |
@@ -59,6 +75,22 @@ Folio reads current prices from [TGJU](https://call1.tgju.org/ajax.json) and [No
 فولیو به شما کمک می‌کند هزینه‌ها، سرمایه‌گذاری‌ها و بدهی‌هایتان را به تومان و با تقویم شمسی پیگیری کنید. در کنار ارزش روز دارایی‌ها می‌بینید که پس از تورم، قدرت خریدتان چقدر بیشتر یا کمتر شده است. می‌توانید برنامه را روی گوشی نصب کنید و آفلاین هم از آن استفاده کنید.
 
 **یک مثال را امتحان کنید.** فرض کنید ۵۰ میلیون تومان وام گرفته‌اید و با نیمی از آن دلار و با نیم دیگر طلا خریده‌اید. با در نظر گرفتن سود وام و تورم، چقدر سود یا زیان کرده‌اید؟ در بخش «محاسبه تورم»، «نمونهٔ ۵۰ میلیون · دلار و طلا» را انتخاب کنید. نرخ سود یا تاریخ پرداخت‌ها را تغییر دهید و نتیجه را ببینید. تغییرات این مثال در حساب‌های شما ثبت نمی‌شود.
+
+### تصاویر برنامه
+
+تصاویر با داده‌های نمونه گرفته شده‌اند. برای دیدن هر تصویر در اندازهٔ اصلی، آن را انتخاب کنید.
+
+**نسخهٔ دسکتاپ**
+
+<a href="docs/screenshots/desktop-dashboard.png"><img src="docs/screenshots/desktop-dashboard.png" width="100%" alt="نمای کلی حساب‌ها، دسته‌های هزینه و نمودار قدرت خرید در رایانه"></a>
+
+**نسخهٔ موبایل**
+
+<p align="center">
+  <a href="docs/screenshots/mobile-dashboard.png"><img src="docs/screenshots/mobile-dashboard.png" width="32%" alt="صفحهٔ اصلی موبایل"></a>
+  <a href="docs/screenshots/mobile-expense.png"><img src="docs/screenshots/mobile-expense.png" width="32%" alt="ثبت هزینهٔ رستوران"></a>
+  <a href="docs/screenshots/mobile-assets.png"><img src="docs/screenshots/mobile-assets.png" width="32%" alt="پیگیری طلا، دلار و بیت‌کوین"></a>
+</p>
 
 ### امکانات فولیو
 
